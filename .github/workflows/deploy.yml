@@ -28,11 +28,7 @@ jobs:
       - name: Upload static portfolio
         uses: actions/upload-pages-artifact@v4
         with:
-          path: |
-            index.html
-            styles.css
-            journey.css
-            app.js
+          path: .
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
